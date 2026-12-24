@@ -26,6 +26,8 @@ currentInput.addEventListener ("keydown",function(event){
 
         const nextInput = newEntry.querySelector(".real-input");
         nextInput.focus()
+        const textArea = document.querySelector(".text-area")
+        textArea.scrollTop = textArea.scrollHeight;
         activatePrompt(nextInput);
 
 
