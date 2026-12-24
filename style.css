@@ -84,9 +84,27 @@ input[type="text"] {
   background-color: transparent; 
   border: none;                  
   outline: none;                 
-  color: #fcfcfc;                
+  color: #00f5fd;                
   caret-color: #ff0000;         
   font-family: inherit;          
   font-size: inherit;            
-  width: 60%;                    
+  width: 60%;    
+  animation: colorchange 5s infinite linear ;                
 }
+@keyframes colorchange {
+    0%{
+        caret-color: #00f5fd;
+    }
+    25% {
+        caret-color: #fd00e8;
+    }
+    50% {
+        caret-color: #cffd00;
+    }
+    75% {
+        caret-color: #0011fd;
+    }
+    100% {
+        caret-color: #ff0000;
+    }
+} 
