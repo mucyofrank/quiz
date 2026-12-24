@@ -1,0 +1,32 @@
+body{
+    background-color: rgb(51, 51, 47);
+}
+.circle-red{
+    width: 20px;
+    height: 20px;
+    border: none;
+    border-radius: 50%;
+    background-color: red;
+    color: black;
+}
+.circle-green{
+
+    width: 20px;
+    height: 20px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgb(0, 255, 13);
+    color: black;
+}
+.circle-yellow{
+    width: 20px;
+    height: 20px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgb(255, 251, 0);
+    color: black;
+}
+.buttons{
+    display: flex;
+    gap: 5px;
+}
