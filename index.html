@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    
     <link rel = "stylesheet" href="style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -19,10 +20,15 @@
             <p>welcome to the terminal.</p>
             <hr>
             <p>type "start" to begin</p>
-            <form  id="terminal-form"></form>
-            <label for="input">user@web:~$</label>
-            <input id="real-input" type="text">
+       
+        <div id="terminal-history">
+            <form  class="terminal-form">
+            <label for="real-input">user@web:~$</label>
+            <input class="real-input" type="text" autofocus>
+            </form>
+        </div>
         </div>
     </div>
+    <script src="script.js"></script>
 </body>
 </html>
