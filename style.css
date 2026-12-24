@@ -9,7 +9,8 @@ body{
     align-items: center;
     justify-content: center;
     min-height: 100vh;
-
+    scrollbar-width:thin;
+    scrollbar-color: red black;
 }
 .circle-red{
     width: 20px;
@@ -53,6 +54,9 @@ body{
     background-color: rgba(29, 28, 28, 0.637);
 }
 .top-bar{
+    position: sticky;
+    z-index: 10;
+    top: 0;
     background-color: rgba(29, 28, 28, 0.637);
     padding: 7px;
     padding-left: 15px;
